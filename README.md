@@ -1,2 +1,2 @@
-# bully
-反霸凌宣導體驗
+# ancient-social-ui
+李白社群媒體介面（FB/IG/LINE）模擬，用於教學
